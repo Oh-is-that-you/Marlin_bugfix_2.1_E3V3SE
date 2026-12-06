@@ -1791,7 +1791,7 @@
 #endif // HAS_DISPLAY
 
 // Filled isometric bed mesh in Leveling > Bed Level Map (Creality DWIN, bilinear ABL).
-//#define BED_LEVEL_VISUALIZER
+#define BED_LEVEL_VISUALIZER
 #if ENABLED(BED_LEVEL_VISUALIZER)
   #define BED_LEVEL_VISUALIZER_DRAW_DELAY_MS 7 // Minimum time between LCD drawing commands
   #if BED_LEVEL_VISUALIZER_DRAW_DELAY_MS < 5
@@ -1917,9 +1917,9 @@
    * an option on the LCD screen to continue the print from the last-known
    * point in the file.
    */
-  //#define POWER_LOSS_RECOVERY
+  #define POWER_LOSS_RECOVERY
   #if ENABLED(POWER_LOSS_RECOVERY)
-    //#define DWIN_PLR_MENU
+    #define DWIN_PLR_MENU
     //#define PLR_HEAT_NOZZLE_ON_REBOOT // Default for the LCD nozzle-on-reboot setting
     #define PLR_ENABLED_DEFAULT       true // Power-Loss Recovery enabled by default. (Set with 'M413 Sn' & M500)
     //#define PLR_HEAT_BED_ON_REBOOT        // Heat up bed immediately on reboot to mitigate object detaching/warping.
@@ -2536,7 +2536,7 @@
  *
  * See https://marlinfw.org/docs/features/lin_advance.html for full instructions.
  */
-//#define LIN_ADVANCE
+#define LIN_ADVANCE
 
 #if ANY(LIN_ADVANCE, FT_MOTION)
   #if ENABLED(DISTINCT_E_FACTORS)
