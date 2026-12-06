@@ -71,7 +71,7 @@ def main() -> int:
     if wanted.get("FT_MOTION", define_enabled("FT_MOTION")):
         if wanted.get("DWIN_INPUT_SHAPING_MENU", define_enabled("DWIN_INPUT_SHAPING_MENU")):
             print("DWIN_INPUT_SHAPING_MENU is legacy-only; FT_MOTION forces it off")
-        wanted["DWIN_INPUT_SHAPING_MENU"] = False
+        wanted["DWIN_INPUT_SHAPING_MENU"] = True
 
     status = 0
     for macro, enabled in wanted.items():
