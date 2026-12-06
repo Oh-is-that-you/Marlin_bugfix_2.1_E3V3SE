@@ -1287,8 +1287,8 @@
  *
  * Tune with M593 D<factor> F<frequency>
  */
-// #define INPUT_SHAPING_X
-// #define INPUT_SHAPING_Y
+ #define INPUT_SHAPING_X
+ #define INPUT_SHAPING_Y
 //#define INPUT_SHAPING_Z
 //#define DWIN_INPUT_SHAPING_MENU // Legacy X/Y menu; automatically disabled with FT_MOTION.
 #if ENABLED(FT_MOTION)
@@ -4464,7 +4464,7 @@
  */
 #define HOST_ACTION_COMMANDS
 #if ENABLED(HOST_ACTION_COMMANDS)
-  //#define HOST_PAUSE_M76                // Tell the host to pause in response to M76
+  #define HOST_PAUSE_M76                // Tell the host to pause in response to M76
   #define HOST_PROMPT_SUPPORT             // Initiate host prompts to get user feedback
   #if ENABLED(HOST_PROMPT_SUPPORT)
     #define HOST_STATUS_NOTIFICATIONS     // Send some status messages to the host as notifications
