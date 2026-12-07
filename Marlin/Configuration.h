@@ -169,7 +169,7 @@
 //   // #define LEVEL_ALGORITHM_MIN  -0.7 //Use auto-leveling algorithm lower bound
 //   // #define LEVEL_ALGORITHM_MAX   0.7 //Use the upper boundary of the automatic leveling algorithm
 // #endif
-// #define USE_BEEPER 1
+#define USE_BEEPER 1
 #define PLATFORM_OFFSET         1 //1: The structural part backplate is 2.5mm, and the firmware needs to be offset. 0: The structural part backplate is not offset.
 #define HIGH_SPEED              1 //High speed mode 1: Turn on high speed mode 150mm/s; 0: Low speed mode 80mm/s
 #define HIGH_SPEED_1            1 //Only switch high-speed macros
